@@ -1,0 +1,21 @@
+{
+  "title": "Alcyone Clinical Prediction Model Starter: TRIPOD Calibration & Decision Curve Analysis",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Zero-wrapper Python (Matplotlib) and pure R (ggplot2) starter templates for TRIPOD-compliant calibration curves with 95% bootstrap CIs and Decision Curve Analysis (DCA). Full kit (Nomogram + Clinical Impact Curve + 2x2 Panel): https://alcyonecraft.github.io/",
+  "keywords": [
+    "clinical-prediction",
+    "decision-curve-analysis",
+    "calibration-plot",
+    "tripod",
+    "nomogram",
+    "matplotlib",
+    "ggplot2"
+  ],
+  "creators": [
+    {
+      "name": "Alcyone",
+      "affiliation": "Alcyone Research Craft"
+    }
+  ]
+}
